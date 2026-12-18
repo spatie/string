@@ -302,12 +302,12 @@ by [Maxime Fabre's underscore package](https://github.com/Anahkiasen/underscore-
 
 For example:
 ```php
-string('i am a slug')->slugify()` // returns 'i-am-a-slug'
+string('i am a slug')->slugify(); // returns 'i-am-a-slug'
 ``` 
 
 Of course, you can chain underscore's methods with our own.
 ```php
-string('i am a slug')->slugify()->between('i', 'a-slug`) // returns '-am-'
+string('i am a slug')->slugify()->between('i', 'a-slug'); // returns '-am-'
 ``` 
 
 Be aware that some underscore methods do not return a string value. Such methods are not chainable.
